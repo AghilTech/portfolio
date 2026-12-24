@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Alex Morgan — Software & Web Developer Portfolio" />
+  <title>Alex Morgan | Software Developer</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    // Apply saved theme before paint to prevent flash
+    (function () {
+      const saved = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = saved || (prefersDark ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a href="#top" class="nav__logo">alex<span>.dev</span></a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#skills" class="nav__link">Skills</a></li>
+        <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <svg class="icon icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn nav__menu-btn"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg class="icon icon--menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+          <svg class="icon icon--close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero__content">
+        <p class="hero__eyebrow">Software &amp; Web Developer</p>
+        <h1 class="hero__title">
+          Building fast, accessible, and thoughtful web applications.
+        </h1>
+        <p class="hero__subtitle">
+          Hi, I'm <strong>Alex Morgan</strong>. I design and engineer clean full-stack
+          experiences with a focus on performance, maintainability, and craft.
+        </p>
+        <div class="hero__cta">
+          <a href="#projects" class="btn btn--primary">View Projects</a>
+          <a href="#contact" class="btn btn--secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section__header">
+        <p class="section__label">01 / About</p>
+        <h2 class="section__title">A bit about me</h2>
+      </div>
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            I'm a software developer based in Seattle with 4+ years of experience
+            turning complex problems into simple, intuitive interfaces and reliable
+            backend services.
+          </p>
+          <p>
+            I enjoy working across the stack—from semantic HTML and responsive CSS
+            to TypeScript APIs and PostgreSQL data models. Outside of coding, I
+            contribute to open-source developer tools and write about web performance.
+          </p>
+        </div>
+        <dl class="about__stats">
+          <div class="stat-card">
+            <dt>Experience</dt>
+            <dd>4+ Years</dd>
+          </div>
+          <div class="stat-card">
+            <dt>Projects Shipped</dt>
+            <dd>20+</dd>
+          </div>
+          <div class="stat-card">
+            <dt>Focus</dt>
+            <dd>Full-Stack Web</dd>
+          </div>
+          <div class="stat-card">
+            <dt>Availability</dt>
+            <dd>Open to roles</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section container" id="skills">
+      <div class="section__header">
+        <p class="section__label">02 / Skills</p>
+        <h2 class="section__title">Tools &amp; Technologies</h2>
+      </div>
+      <div class="skills__grid">
+        <article class="skill-group">
+          <h3>Frontend</h3>
+          <ul class="tag-list">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript (ES6+)</li>
+            <li>TypeScript</li>
+            <li>React</li>
+            <li>Accessibility (a11y)</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>Backend</h3>
+          <ul class="tag-list">
+            <li>Node.js</li>
+            <li>Python</li>
+            <li>REST &amp; GraphQL</li>
+            <li>PostgreSQL</li>
+            <li>Redis</li>
+          </ul>
+        </article>
+        <article class="skill-group">
+          <h3>Tooling &amp; Cloud</h3>
+          <ul class="tag-list">
+            <li>Git &amp; GitHub Actions</li>
+            <li>Docker</li>
+            <li>Linux</li>
+            <li>AWS / Cloudflare</li>
+            <li>Automated Testing</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section container" id="projects">
+      <div class="section__header">
+        <p class="section__label">03 / Projects</p>
+        <h2 class="section__title">Selected Work</h2>
+      </div>
+      <div class="projects__grid">
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__year">2026</span>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="PulseBoard GitHub repository">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="PulseBoard live demo">Live Demo</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">PulseBoard</h3>
+          <p class="project-card__desc">
+            A real-time uptime and latency monitoring dashboard for microservices,
+            featuring lightweight WebSocket streams and instant alert webhooks.
+          </p>
+          <ul class="tag-list tag-list--compact">
+            <li>TypeScript</li>
+            <li>Node.js</li>
+            <li>WebSockets</li>
+            <li>PostgreSQL</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__year">2025</span>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="MarkFlow GitHub repository">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="MarkFlow live demo">Live Demo</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">MarkFlow</h3>
+          <p class="project-card__desc">
+            A distraction-free Markdown note editor with local-first storage,
+            keyboard-driven navigation, and instant HTML/PDF export.
+          </p>
+          <ul class="tag-list tag-list--compact">
+            <li>HTML/CSS</li>
+            <li>Vanilla JS</li>
+            <li>IndexedDB</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <div class="project-card__top">
+            <span class="project-card__year">2025</span>
+            <div class="project-card__links">
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="QueryLens GitHub repository">GitHub</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="QueryLens live demo">Live Demo</a>
+            </div>
+          </div>
+          <h3 class="project-card__title">QueryLens</h3>
+          <p class="project-card__desc">
+            A visual SQL explain-plan analyzer that highlights sequential scans,
+            index bottlenecks, and estimated row costs in plain language.
+          </p>
+          <ul class="tag-list tag-list--compact">
+            <li>Python</li>
+            <li>React</li>
+            <li>PostgreSQL</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section container" id="contact">
+      <div class="section__header">
+        <p class="section__label">04 / Contact</p>
+        <h2 class="section__title">Let's work together</h2>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info">
+          <p>
+            Have a project in mind, a role to discuss, or just want to say hello?
+            Send me a message and I'll get back to you within a day or two.
+          </p>
+          <ul class="contact__links">
+            <li>
+              <span>Email</span>
+              <a href="mailto:alex@example.com">alex@example.com</a>
+            </li>
+            <li>
+              <span>GitHub</span>
+              <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/alexmorgan</a>
+            </li>
+            <li>
+              <span>LinkedIn</span>
+              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/alexmorgan</a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>&copy; <span id="year"></span> Alex Morgan. Built with HTML, CSS &amp; JS.</p>
+      <a href="#top" class="footer__top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
